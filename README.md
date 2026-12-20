@@ -43,9 +43,9 @@ Salidas del CD4017: Q0→D1, Q1→D2, Q2→D3, Q3→D4, Q4→D5, Q5→D6, Q6→D
 
 ## Esquemático y PCB
 
-![Esquemático](schematic.png)
+![Esquemático](schematic.PNG)
 
-![PCB](pcb.png)
+![PCB](pcb.PNG)
 
 ## Lista de materiales (BOM)
 
