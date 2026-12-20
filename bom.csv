@@ -1,0 +1,11 @@
+Comment,Designator,Footprint,Quantity,Manufacturer Part Number,Supplier,Unit Price USD,Total USD
+NE555P,U1,DIP-8_W7.62mm,1,NE555P,DigiKey,0.51,0.51
+CD4017BE,U2,mis_huellas:N16,1,CD4017BE,DigiKey,1.27,1.27
+LED red 5mm,"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10",LED_D5.0mm,10,C503B-RAN-CA0C0AA2,DigiKey,0.194,1.94
+1k,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,CFR-25JB-52-1K,DigiKey,0.10,0.10
+470,R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,RNF14FTD470R,DigiKey,0.10,0.10
+100k,RV1,Potentiometer_ACP_CA6-H2.5_Horizontal,1,CA6H 100K,X-On (min 10 pcs),0.29,0.29
+10uF,C1,CP_Radial_D5.0mm_P2.00mm,1,ECA-1EM100,DigiKey,0.23,0.23
+10nF,C2,C_Disc_D5.0mm_W2.5mm_P5.00mm,1,K103K10X7RH5TH5,DigiKey,0.23,0.23
+Conn_01x02_Socket,J1,PinSocket_1x02_P2.54mm_Vertical,1,2.54mm female header 1x2,DigiKey,0.24,0.24
+TOTAL,,,,,,,4.91
